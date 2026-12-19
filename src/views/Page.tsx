@@ -182,7 +182,7 @@ function ProjectPage({ slug }: { slug: string }) {
 
 function Leadership() {
   return (
-    <Sheet title={leadership.title} lead={leadership.place}>
+    <Sheet title={leadership.title} lead={`${leadership.place}, ${leadership.period}`}>
       <p className="mb-8 max-w-[62ch] leading-relaxed">{leadership.intro}</p>
       {leadership.groups.map((g) => (
         <Band key={g.name} label={g.name}>
@@ -251,7 +251,7 @@ function Research() {
       </Band>
       <Band label="Written work">
         <p className="max-w-[62ch] leading-relaxed">
-          Two reports from a managing internship: a comparison of SBI ATMs with other banks, and a study of
+          Two reports from an internship at State Bank of India: a comparison of SBI ATMs with other banks, and a study of
           cybersecurity and financial threats.
         </p>
       </Band>

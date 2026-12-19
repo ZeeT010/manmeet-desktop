@@ -68,8 +68,9 @@ export function ResumeSheet() {
       <section>
         <h2>Leadership</h2>
         <div>
-          <Row title={leadership.title} note={leadership.place} date="Joined November 2024" />
+          <Row title={leadership.title} note={leadership.place} date={leadership.period} />
           <p>
+            Member from November 2024.{' '}
             {leadership.groups
               .flatMap((g) => g.points)
               .join(' ')}

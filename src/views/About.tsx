@@ -111,14 +111,15 @@ export function About() {
         astronomical imaging.
       </p>
       <p>
-        As a managing intern in June and July 2026, Singh ran a survey and prepared two reports: a comparison of SBI ATMs with those of
+        In June and July 2026, Singh was a <WikiLink to="experience">technical intern at State Bank of India</WikiLink> (SBI). The
+        work included running a survey and preparing two reports: a comparison of SBI ATMs with those of
         other banks, and a study of cybersecurity and financial threats.
       </p>
 
       <h2 id="wiki-leadership">Leadership</h2>
       <p>
         Singh joined the R&amp;D domain of the {leadership.place.replace(', SRM University', '')} in November 2024 and
-        later became its Head. The role covers leading student research teams in AI/ML and cybersecurity, running{' '}
+        became its Head in September 2025. The role covers leading student research teams in AI/ML and cybersecurity, running{' '}
         <WikiLink to="leadership">workshops and events</WikiLink>, conducting interviews and guiding student projects.
         Singh has also taken part in multiple hackathons.
       </p>

@@ -53,7 +53,7 @@ const entries: Entry[] = [
     title: leadership.title,
     where: 'Leadership',
     route: 'leadership',
-    text: `${leadership.place}. ${leadership.intro} ${leadership.groups.flatMap((g) => g.points).join(' ')}`,
+    text: `${leadership.place}. ${leadership.period}. ${leadership.intro} ${leadership.groups.flatMap((g) => g.points).join(' ')}`,
   },
   ...skills.map((s) => ({
     title: s.group,

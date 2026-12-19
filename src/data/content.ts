@@ -51,11 +51,11 @@ export interface Job {
 /** Most recent first. */
 export const experience: Job[] = [
   {
-    id: 'managing-intern',
-    title: 'Managing Intern',
-    place: 'Banking and cybersecurity research',
+    id: 'sbi',
+    title: 'Technical Intern',
+    place: 'State Bank of India (SBI)',
     period: 'June – July 2026',
-    intro: 'Survey-based research into banking services and the security threats around them.',
+    intro: 'A technical internship that also involved managing a survey and turning the findings into reports on banking services and security.',
     points: [
       'Conducted a survey and prepared two reports.',
       'Compared SBI ATMs with those of other banks.',
@@ -163,8 +163,9 @@ export const projects: Project[] = [
 export const leadership = {
   title: 'Head, Research & Development Domain',
   place: 'IEEE Student Branch, SRM University',
+  period: 'September 2025 – Present',
   intro:
-    'I joined the R&D domain as a member in November 2024 and went on to become its Head. The work is part research, part teaching and part making sure things actually happen.',
+    'I joined the R&D domain as a member in November 2024 and became its Head in September 2025. The work is part research, part teaching and part making sure things actually happen.',
   groups: [
     {
       name: 'Research',
@@ -232,7 +233,7 @@ export const research = {
 export const achievements = [
   {
     title: 'Head of R&D at the IEEE Student Branch',
-    text: 'Progressed from member, joining in November 2024, to leading the domain.',
+    text: 'Joined as a member in November 2024 and became Head in September 2025.',
     to: 'leadership',
   },
   {
