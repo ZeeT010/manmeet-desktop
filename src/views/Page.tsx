@@ -242,7 +242,7 @@ function Research() {
       </Band>
       <Band label="Laboratory">
         <h2 className="item-title">Machine Vision Intelligence Lab</h2>
-        <p className="mt-1 text-mute">{experience[0].period}, ANRF–SERB TARE Scheme</p>
+        <p className="mt-1 text-mute">{experience.find((j) => j.id === 'mvil')!.period}, ANRF–SERB TARE Scheme</p>
         <p className="mt-3 max-w-[62ch] leading-relaxed">
           Unsupervised anomaly detection in radio imaging. An autoencoder learns to rebuild ordinary images; when it
           rebuilds one badly, that image deserves a closer look.

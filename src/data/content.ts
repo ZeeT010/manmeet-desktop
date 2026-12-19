@@ -48,7 +48,21 @@ export interface Job {
   points: string[]
 }
 
+/** Most recent first. */
 export const experience: Job[] = [
+  {
+    id: 'managing-intern',
+    title: 'Managing Intern',
+    place: 'Banking and cybersecurity research',
+    period: 'June – July 2026',
+    intro: 'Survey-based research into banking services and the security threats around them.',
+    points: [
+      'Conducted a survey and prepared two reports.',
+      'Compared SBI ATMs with those of other banks.',
+      'Wrote a research report on cybersecurity and financial threats.',
+      'Internship certificate available.',
+    ],
+  },
   {
     id: 'mvil',
     title: 'Research Intern',
@@ -61,20 +75,6 @@ export const experience: Job[] = [
       'Prepared and preprocessed datasets, ran experiments and evaluated models.',
       'Analysed reconstruction error and explored latent-space features to see how anomalies separate from normal data.',
       'Focused on astronomical imaging and unsupervised methods, where labelled examples are scarce.',
-    ],
-  },
-  {
-    // The year is not confirmed by any of the source resumes. Add it here once checked.
-    id: 'managing-intern',
-    title: 'Managing Intern',
-    place: 'Banking and cybersecurity research',
-    period: 'June – July',
-    intro: 'Survey-based research into banking services and the security threats around them.',
-    points: [
-      'Conducted a survey and prepared two reports.',
-      'Compared SBI ATMs with those of other banks.',
-      'Wrote a research report on cybersecurity and financial threats.',
-      'Internship certificate available.',
     ],
   },
 ]

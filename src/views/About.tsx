@@ -111,7 +111,7 @@ export function About() {
         astronomical imaging.
       </p>
       <p>
-        As a managing intern, Singh also ran a survey and prepared two reports: a comparison of SBI ATMs with those of
+        As a managing intern in June and July 2026, Singh ran a survey and prepared two reports: a comparison of SBI ATMs with those of
         other banks, and a study of cybersecurity and financial threats.
       </p>
 
