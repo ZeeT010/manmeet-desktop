@@ -111,9 +111,10 @@ export function About() {
         astronomical imaging.
       </p>
       <p>
-        In June and July 2026, Singh was a <WikiLink to="experience">technical intern at State Bank of India</WikiLink> (SBI). The
+        From June to August 2026, Singh was a{' '}
+        <WikiLink to="experience">summer intern at State Bank of India</WikiLink> (SBI), at its Local Head Office in Patna. The
         work included running a survey and preparing two reports: a comparison of SBI ATMs with those of
-        other banks, and a study of cybersecurity and financial threats.
+        other banks, and a study of financial cyber crime and how to protect against it.
       </p>
 
       <h2 id="wiki-leadership">Leadership</h2>

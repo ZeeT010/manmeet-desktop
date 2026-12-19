@@ -251,8 +251,8 @@ function Research() {
       </Band>
       <Band label="Written work">
         <p className="max-w-[62ch] leading-relaxed">
-          Two reports from an internship at State Bank of India: a comparison of SBI ATMs with other banks, and a study of
-          cybersecurity and financial threats.
+          Two reports from a summer internship at State Bank of India: a comparison of SBI ATMs with other banks, and a study of
+          financial cyber crime and how to protect against it.
         </p>
       </Band>
     </Sheet>

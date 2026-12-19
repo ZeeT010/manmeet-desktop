@@ -52,14 +52,14 @@ export interface Job {
 export const experience: Job[] = [
   {
     id: 'sbi',
-    title: 'Technical Intern',
-    place: 'State Bank of India (SBI)',
-    period: 'June – July 2026',
-    intro: 'A technical internship that also involved managing a survey and turning the findings into reports on banking services and security.',
+    title: 'Summer Intern, Learning & Development',
+    place: 'State Bank of India (SBI), Local Head Office, Patna',
+    period: 'June – August 2026',
+    intro: 'Two research projects for the bank: how well its ATMs are run, and how people can protect themselves from financial cyber crime.',
     points: [
-      'Conducted a survey and prepared two reports.',
-      'Compared SBI ATMs with those of other banks.',
-      'Wrote a research report on cybersecurity and financial threats.',
+      'Conducted a survey and prepared two project reports.',
+      'Compared the conduct and maintenance of SBI ATMs with those of other banks, and how they could be improved.',
+      'Wrote “Growing Menace of Financial Cyber Crime: How to Protect Yourself”, a report on cybersecurity and financial threats.',
       'Internship certificate available.',
     ],
   },
